@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Local meal photo used by meal cards. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="200dp"
+    android:viewportWidth="320"
+    android:viewportHeight="200">
+
+    <!-- Warm background -->
+    <path
+        android:fillColor="#FFF2E9"
+        android:pathData="M0,0h320v200h-320z" />
+
+    <!-- Plate rim -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M160,100 m-64,0 a64,64 0 1,0 128,0 a64,64 0 1,0 -128,0" />
+    <path
+        android:fillColor="#EAF4EC"
+        android:pathData="M160,100 m-54,0 a54,54 0 1,0 108,0 a54,54 0 1,0 -108,0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M160,100 m-44,0 a44,44 0 1,0 88,0 a44,44 0 1,0 -88,0" />
+
+    <!-- Food: tomato, greens and egg -->
+    <path
+        android:fillColor="#FF8A3D"
+        android:pathData="M138,88 m-15,0 a15,15 0 1,0 30,0 a15,15 0 1,0 -30,0" />
+    <path
+        android:fillColor="#2E9E5B"
+        android:pathData="M180,86 m-11,0 a11,11 0 1,0 22,0 a11,11 0 1,0 -22,0" />
+    <path
+        android:fillColor="#E8C76C"
+        android:pathData="M166,118 m-9,0 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0" />
+
+    <!-- Leaf garnish -->
+    <path
+        android:fillColor="#237A46"
+        android:pathData="M196,62 q14,-4 20,10 q-14,4 -20,-10z" />
+</vector>

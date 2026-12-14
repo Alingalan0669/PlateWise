@@ -1,0 +1,1958 @@
+{
+  "warning": null,
+  "days": [
+    {
+      "day": 1,
+      "meals": [
+        {
+          "type": "breakfast",
+          "options": [
+            {
+              "dish": "Champorado",
+              "est_cost_php": 23,
+              "ingredients": [
+                {
+                  "item": "glutinous rice",
+                  "qty": "1/2 cup",
+                  "est_price_php": 7
+                },
+                {
+                  "item": "cocoa powder",
+                  "qty": "1 tbsp",
+                  "est_price_php": 7
+                },
+                {
+                  "item": "sugar",
+                  "qty": "1 tbsp",
+                  "est_price_php": 2
+                },
+                {
+                  "item": "evaporated milk",
+                  "qty": "2 tbsp",
+                  "est_price_php": 7
+                }
+              ]
+            },
+            {
+              "dish": "Lugaw with Egg",
+              "est_cost_php": 32,
+              "ingredients": [
+                {
+                  "item": "rice",
+                  "qty": "1/2 cup",
+                  "est_price_php": 12
+                },
+                {
+                  "item": "egg",
+                  "qty": "1 pc",
+                  "est_price_php": 10
+                },
+                {
+                  "item": "garlic",
+                  "qty": "1 clove",
+                  "est_price_php": 2
+                },
+                {
+                  "item": "ginger",
+                  "qty": "small piece",
+                  "est_price_php": 3
+                },
+                {
+                  "item": "cooking oil",
+                  "qty": "1 tsp",
+                  "est_price_php": 5
+                }
+              ]
+            },
+            {
+              "dish": "Pandesal with Egg",
+              "est_cost_php": 28,
+              "ingredients": [
+                {
+                  "item": "pandesal",
+                  "qty": "3 pcs",
+                  "est_price_php": 12
+                },
+                {
+                  "item": "egg",
+                  "qty": "1 pc",
+                  "est_price_php": 10
+                },
+                {
+                  "item": "cooking oil",
+                  "qty": "1 tsp",
+                  "est_price_php": 4
+                },
+                {
+                  "item": "salt",
+                  "qty": "pinch",
+                  "est_price_php": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lunch",
+          "options": [
+            {
+              "dish": "Monggo with Malunggay",
+              "est_cost_php": 38,
+              "ingredients": [
+                {
+                  "item": "monggo",
+                  "qty": "1/2 cup",
+                  "est_price_php": 10
+                },
+                {
+                  "item": "malunggay",
+                  "qty": "1 bundle",
+                  "est_price_php": 10
+                },
+                {
+                  "item": "garlic",
+                  "qty": "2 cloves",
+                  "est_price_php": 3
+                },
+                {
+                  "item": "onion",
+                  "qty": "1 small",
+                  "est_price_php": 5
+                },
+                {
+                  "item": "rice",
+                  "qty": "1 cup",
+                  "est_price_php": 10
+                }
+              ]
+            },
+            {
+              "dish": "Ginisang Ampalaya",
+              "est_cost_php": 48,
+              "ingredients": [
+                {
+                  "item": "ampalaya",
+                  "qty": "1 medium",
+                  "est_price_php": 20
+                },
+                {
+                  "item": "egg",
+                  "qty": "1 pc",
+                  "est_price_php": 10
+                },
+                {
+                  "item": "tomato",
+                  "qty": "1 pc",
+                  "est_price_php": 5
+                },
+                {
+                  "item": "onion",
+                  "qty": "1 small",
+                  "est_price_php": 5
+                },
+                {
+                  "item": "rice",
+                  "qty": "1 cup",
+                  "est_price_php": 8
+                }
+              ]
+            },
+            {
+              "dish": "Sardinas with Rice",
+              "est_cost_php": 42,
+              "ingredients": [
+                {
+                  "item": "canned sardines",
+                  "qty": "1 small can",
+                  "est_price_php": 25
+                },
+                {
+                  "item": "onion",
+                  "qty": "1 small",
+                  "est_price_php": 5
+                },
+                {
+                  "item": "garlic",
+                  "qty": "1 clove",
+                  "est_price_php": 2
+                },
+                {
+                  "item": "rice",
+                  "qty": "1 cup",
+                  "est_price_php": 10
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "dinner",
+          "options": [
+            {
+              "dish": "Ginisang Kangkong",
+              "est_cost_php": 28,
+              "ingredients": [
+                {
+                  "item": "kangkong",
+                  "qty": "1 bundle",
+                  "est_price_php": 10
+                },
+                {
+                  "item": "garlic",
+                  "qty": "2 cloves",
+                  "est_price_php": 3
+                },
+                {
+                  "item": "soy sauce",
+                  "qty": "1 tbsp",
+                  "est_price_php": 2
+                },
+                {
+                  "item": "cooking oil",
+                  "qty": "1 tsp",
+                  "est_price_php": 3
+                },
+                {
+                  "item": "rice",
+                  "qty": "1 cup",
+                  "est_price_php": 10
+                }
+              ]
+            },
+            {
+              "dish": "Eggplant Omelet",
+              "est_cost_php": 38,
+              "ingredients": [
+                {
+                  "item": "eggplant",
+                  "qty": "1 medium",
+                  "est_price_php": 15
+                },
+                {
+                  "item": "egg",
+                  "qty": "1 pc",
+                  "est_price_php": 10
+                },
+                {
+                  "item": "cooking oil",
+                  "qty": "1 tbsp",
+                  "est_price_php": 5
+                },
+                {
+                  "item": "rice",
+                  "qty": "1 cup",
+                  "est_price_php": 8
+                }
+              ]
+            },
+            {
+              "dish": "Misua Soup",
+              "est_cost_php": 33,
+              "ingredients": [
+                {
+                  "item": "misua noodles",
+                  "qty": "1 bundle",
+                  "est_price_php": 10
+                },
+                {
+                  "item": "egg",
+                  "qty": "1 pc",
+                  "est_price_php": 10
+                },
+                {
+                  "item": "garlic",
+                  "qty": "1 clove",
+                  "est_price_php": 2
+                },
+                {
+                  "item": "patola",
+                  "qty": "1 small",
+                  "est_price_php": 11
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "meals": [
+        {
+          "type": "breakfast",
+          "options": [
+            {
+              "dish": "Tuyo with Rice",
+              "est_cost_php": 25,
+              "ingredients": [
+                {
+                  "item": "dried tuyo",
+                  "qty": "2 pcs",
+                  "est_price_php": 10
+                },
+                {
+                  "item": "rice",
+                  "qty": "1 cup",
+                  "est_price_php": 10
+                },
+                {
+                  "item": "tomato",
+                  "qty": "1 pc",
+                  "est_price_php": 5
+                }
+              ]
+            },
+            {
+              "dish": "Oatmeal with Banana",
+              "est_cost_php": 34,
+              "ingredients": [
+                {
+                  "item": "oats",
+                  "qty": "1/2 cup",
+                  "est_price_php": 15
+                },
+                {
+                  "item": "banana",
+                  "qty": "1 pc",
+                  "est_price_php": 10
+                },
+                {
+                  "item": "sugar",
+                  "qty": "1 tbsp",
+                  "est_price_php": 2
+                },
+                {
+                  "item": "evaporated milk",
+                  "qty": "2 tbsp",
+                  "est_price_php": 7
+                }
+              ]
+            },
+            {
+              "dish": "Egg Fried Rice",
+              "est_cost_php": 30,
+              "ingredients": [
+                {
+                  "item": "rice",
+                  "qty": "1 cup",
+                  "est_price_php": 12
+                },
+                {
+                  "item": "egg",
+                  "qty": "1 pc",
+                  "est_price_php": 10
+                },
+                {
+                  "item": "garlic",
+                  "qty": "2 cloves",
+                  "est_price_php": 3
+                },
+                {
+                  "item": "cooking oil",
+                  "qty": "1 tsp",
+                  "est_price_php": 5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lunch",
+          "options": [
+            {
+              "dish": "Ginisang Sitaw",
+              "est_cost_php": 33,
+              "ingredients": [
+                {
+                  "item": "sitaw",
+                  "qty": "1 bundle",
+                  "est_price_php": 11
+                },
+                {
+                  "item": "ground pork",
+                  "qty": "50 g",
+                  "est_price_php": 12
+                },
+                {
+                  "item": "garlic",
+                  "qty": "2 cloves",
+                  "est_price_php": 3
+                },
+                {
+                  "item": "soy sauce",
+                  "qty": "1 tbsp",
+                  "est_price_php": 2
+                },
+                {
+                  "item": "rice",
+                  "qty": "1 cup",
+                  "est_price_php": 5
+                }
+              ]
+            },
+            {
+              "dish": "Adobong Kangkong",
+              "est_cost_php": 38,
+              "ingredients": [
+                {
+                  "item": "kangkong",
+                  "qty": "1 bundle",
+                  "est_price_php": 15
+                },
+                {
+                  "item": "garlic",
+                  "qty": "3 cloves",
+                  "est_price_php": 4
+                },
+                {
+                  "item": "soy sauce",
+                  "qty": "2 tbsp",
+                  "est_price_php": 3
+                },
+                {
+                  "item": "vinegar",
+                  "qty": "1 tbsp",
+                  "est_price_php": 2
+                },
+                {
+                  "item": "rice",
+                  "qty": "1 cup",
+                  "est_price_php": 14
+                }
+              ]
+            },
+            {
+              "dish": "Tokwa with Rice",
+              "est_cost_php": 42,
+              "ingredients": [
+                {
+                  "item": "tokwa",
+                  "qty": "1 pc",
+                  "est_price_php": 20
+                },
+                {
+                  "item": "soy sauce",
+                  "qty": "1 tbsp",
+                  "est_price_php": 2
+                },
+                {
+                  "item": "onion",
+                  "qty": "1 small",
+                  "est_price_php": 5
+                },
+                {
+                  "item": "tomato",
+                  "qty": "1 pc",
+                  "est_price_php": 5
+                },
+                {
+                  "item": "rice",
+                  "qty": "1 cup",
+                  "est_price_php": 10
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "dinner",
+          "options": [
+            {
+              "dish": "Chicken Tinola",
+              "est_cost_php": 48,
+              "ingredients": [
+                {
+                  "item": "chicken",
+                  "qty": "1/4 kg",
+                  "est_price_php": 28
+                },
+                {
+                  "item": "sayote",
+                  "qty": "1 small",
+                  "est_price_php": 10
+                },
+                {
+                  "item": "ginger",
+                  "qty": "small piece",
+                  "est_price_php": 3
+                },
+                {
+                  "item": "malunggay",
+                  "qty": "small bundle",
+                  "est_price_php": 5
+                },
+                {
+                  "item": "rice",
+                  "qty": "1 cup",
+                  "est_price_php": 2
+                }
+              ]
+            },
+            {
+              "dish": "Ginisang Pechay",
+              "est_cost_php": 35,
+              "ingredients": [
+                {
+                  "item": "pechay",
+                  "qty": "1 bundle",
+                  "est_price_php": 15
+                },
+                {
+                  "item": "garlic",
+                  "qty": "2 cloves",
+                  "est_price_php": 3
+                },
+                {
+                  "item": "cooking oil",
+                  "qty": "1 tsp",
+                  "est_price_php": 3
+                },
+                {
+                  "item": "salt",
+                  "qty": "pinch",
+                  "est_price_php": 2
+                },
+                {
+                  "item": "rice",
+                  "qty": "1 cup",
+                  "est_price_php": 12
+                }
+              ]
+            },
+            {
+              "dish": "Sardine Omelet",
+              "est_cost_php": 40,
+              "ingredients": [
+                {
+                  "item": "canned sardines",
+                  "qty": "1/2 can",
+                  "est_price_php": 15
+                },
+                {
+                  "item": "egg",
+                  "qty": "1 pc",
+                  "est_price_php": 10
+                },
+                {
+                  "item": "onion",
+                  "qty": "1 small",
+                  "est_price_php": 5
+                },
+                {
+                  "item": "cooking oil",
+                  "qty": "1 tsp",
+                  "est_price_php": 5
+                },
+                {
+                  "item": "rice",
+                  "qty": "1 cup",
+                  "est_price_php": 5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "meals": [
+        {
+          "type": "breakfast",
+          "options": [
+            {
+              "dish": "Banana Cue Rice",
+              "est_cost_php": 21,
+              "ingredients": [
+                {
+                  "item": "saba banana",
+                  "qty": "2 pcs",
+                  "est_price_php": 9
+                },
+                {
+                  "item": "brown sugar",
+                  "qty": "1 tbsp",
+                  "est_price_php": 4
+                },
+                {
+                  "item": "rice",
+                  "qty": "1/2 cup",
+                  "est_price_php": 8
+                }
+              ]
+            },
+            {
+              "dish": "Pandesal with Peanut",
+              "est_cost_php": 25,
+              "ingredients": [
+                {
+                  "item": "pandesal",
+                  "qty": "3 pcs",
+                  "est_price_php": 12
+                },
+                {
+                  "item": "peanut butter",
+                  "qty": "1 tbsp",
+                  "est_price_php": 10
+                },
+                {
+                  "item": "banana",
+                  "qty": "1 small",
+                  "est_price_php": 3
+                }
+              ]
+            },
+            {
+              "dish": "Lugaw Plain",
+              "est_cost_php": 22,
+              "ingredients": [
+                {
+                  "item": "rice",
+                  "qty": "1/2 cup",
+                  "est_price_php": 12
+                },
+                {
+                  "item": "garlic",
+                  "qty": "2 cloves",
+                  "est_price_php": 3
+                },
+                {
+                  "item": "ginger",
+                  "qty": "small piece",
+                  "est_price_php": 3
+                },
+                {
+                  "item": "cooking oil",
+                  "qty": "1 tsp",
+                  "est_price_php": 4
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lunch",
+          "options": [
+            {
+              "dish": "Pork Adobo",
+              "est_cost_php": 48,
+              "ingredients": [
+                {
+                  "item": "pork",
+                  "qty": "1/4 kg",
+                  "est_price_php": 28
+                },
+                {
+                  "item": "soy sauce",
+                  "qty": "2 tbsp",
+                  "est_price_php": 3
+                },
+                {
+                  "item": "vinegar",
+                  "qty": "1 tbsp",
+                  "est_price_php": 2
+                },
+                {
+                  "item": "garlic",
+                  "qty": "3 cloves",
+                  "est_price_php": 3
+                },
+                {
+                  "item": "rice",
+                  "qty": "1 cup",
+                  "est_price_php": 12
+                }
+              ]
+            },
+            {
+              "dish": "Chicken Adobo",
+              "est_cost_php": 52,
+              "ingredients": [
+                {
+                  "item": "chicken",
+                  "qty": "1/4 kg",
+                  "est_price_php": 35
+                },
+                {
+                  "item": "soy sauce",
+                  "qty": "2 tbsp",
+                  "est_price_php": 3
+                },
+                {
+                  "item": "vinegar",
+                  "qty": "1 tbsp",
+                  "est_price_php": 2
+                },
+                {
+                  "item": "garlic",
+                  "qty": "3 cloves",
+                  "est_price_php": 3
+                },
+                {
+                  "item": "rice",
+                  "qty": "1 cup",
+                  "est_price_php": 9
+                }
+              ]
+            },
+            {
+              "dish": "Tokwa Adobo",
+              "est_cost_php": 40,
+              "ingredients": [
+                {
+                  "item": "tokwa",
+                  "qty": "1 pc",
+                  "est_price_php": 20
+                },
+                {
+                  "item": "soy sauce",
+                  "qty": "2 tbsp",
+                  "est_price_php": 3
+                },
+                {
+                  "item": "vinegar",
+                  "qty": "1 tbsp",
+                  "est_price_php": 2
+                },
+                {
+                  "item": "garlic",
+                  "qty": "2 cloves",
+                  "est_price_php": 3
+                },
+                {
+                  "item": "rice",
+                  "qty": "1 cup",
+                  "est_price_php": 12
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "dinner",
+          "options": [
+            {
+              "dish": "Ginisang Repolyo",
+              "est_cost_php": 25,
+              "ingredients": [
+                {
+                  "item": "cabbage",
+                  "qty": "1/4 head",
+                  "est_price_php": 8
+                },
+                {
+                  "item": "carrot",
+                  "qty": "1 small",
+                  "est_price_php": 8
+                },
+                {
+                  "item": "garlic",
+                  "qty": "2 cloves",
+                  "est_price_php": 3
+                },
+                {
+                  "item": "cooking oil",
+                  "qty": "1 tsp",
+                  "est_price_php": 3
+                },
+                {
+                  "item": "salt",
+                  "qty": "pinch",
+                  "est_price_php": 3
+                }
+              ]
+            },
+            {
+              "dish": "Tortang Talong",
+              "est_cost_php": 35,
+              "ingredients": [
+                {
+                  "item": "eggplant",
+                  "qty": "1 medium",
+                  "est_price_php": 15
+                },
+                {
+                  "item": "egg",
+                  "qty": "1 pc",
+                  "est_price_php": 10
+                },
+                {
+                  "item": "cooking oil",
+                  "qty": "1 tbsp",
+                  "est_price_php": 5
+                },
+                {
+                  "item": "salt",
+                  "qty": "pinch",
+                  "est_price_php": 1
+                },
+                {
+                  "item": "rice",
+                  "qty": "1/2 cup",
+                  "est_price_php": 4
+                }
+              ]
+            },
+            {
+              "dish": "Upo Guisado",
+              "est_cost_php": 34,
+              "ingredients": [
+                {
+                  "item": "upo",
+                  "qty": "1 small",
+                  "est_price_php": 18
+                },
+                {
+                  "item": "tomato",
+                  "qty": "1 pc",
+                  "est_price_php": 5
+                },
+                {
+                  "item": "garlic",
+                  "qty": "2 cloves",
+                  "est_price_php": 3
+                },
+                {
+                  "item": "cooking oil",
+                  "qty": "1 tsp",
+                  "est_price_php": 3
+                },
+                {
+                  "item": "rice",
+                  "qty": "1/2 cup",
+                  "est_price_php": 5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "meals": [
+        {
+          "type": "breakfast",
+          "options": [
+            {
+              "dish": "Sinangag with Egg",
+              "est_cost_php": 23,
+              "ingredients": [
+                {
+                  "item": "rice",
+                  "qty": "1 cup",
+                  "est_price_php": 7
+                },
+                {
+                  "item": "egg",
+                  "qty": "1 pc",
+                  "est_price_php": 8
+                },
+                {
+                  "item": "garlic",
+                  "qty": "2 cloves",
+                  "est_price_php": 3
+                },
+                {
+                  "item": "cooking oil",
+                  "qty": "1 tsp",
+                  "est_price_php": 5
+                }
+              ]
+            },
+            {
+              "dish": "Pandesal with Kesong Puti",
+              "est_cost_php": 33,
+              "ingredients": [
+                {
+                  "item": "pandesal",
+                  "qty": "3 pcs",
+                  "est_price_php": 12
+                },
+                {
+                  "item": "kesong puti",
+                  "qty": "1 slice",
+                  "est_price_php": 15
+                },
+                {
+                  "item": "tomato",
+                  "qty": "1 small",
+                  "est_price_php": 6
+                }
+              ]
+            },
+            {
+              "dish": "Champorado Tuyo",
+              "est_cost_php": 35,
+              "ingredients": [
+                {
+                  "item": "glutinous rice",
+                  "qty": "1/2 cup",
+                  "est_price_php": 12
+                },
+                {
+                  "item": "cocoa powder",
+                  "qty": "1 tbsp",
+                  "est_price_php": 8
+                },
+                {
+                  "item": "sugar",
+                  "qty": "1 tbsp",
+                  "est_price_php": 2
+                },
+                {
+                  "item": "dried tuyo",
+                  "qty": "1 pc",
+                  "est_price_php": 13
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lunch",
+          "options": [
+            {
+              "dish": "Sinigang na Bangus",
+              "est_cost_php": 51,
+              "ingredients": [
+                {
+                  "item": "bangus",
+                  "qty": "1/4 kg",
+                  "est_price_php": 28
+                },
+                {
+                  "item": "kangkong",
+                  "qty": "1 bundle",
+                  "est_price_php": 8
+                },
+                {
+                  "item": "tomato",
+                  "qty": "1 pc",
+                  "est_price_php": 5
+                },
+                {
+                  "item": "sinigang mix",
+                  "qty": "1/2 pack",
+                  "est_price_php": 7
+                },
+                {
+                  "item": "rice",
+                  "qty": "1 cup",
+                  "est_price_php": 3
+                }
+              ]
+            },
+            {
+              "dish": "Paksiw na Galunggong",
+              "est_cost_php": 50,
+              "ingredients": [
+                {
+                  "item": "galunggong",
+                  "qty": "1/4 kg",
+                  "est_price_php": 30
+                },
+                {
+                  "item": "vinegar",
+                  "qty": "2 tbsp",
+                  "est_price_php": 3
+                },
+                {
+                  "item": "ginger",
+                  "qty": "small piece",
+                  "est_price_php": 3
+                },
+                {
+                  "item": "eggplant",
+                  "qty": "1 small",
+                  "est_price_php": 10
+                },
+                {
+                  "item": "rice",
+                  "qty": "1 cup",
+                  "est_price_php": 4
+                }
+              ]
+            },
+            {
+              "dish": "Ginisang Kalabasa",
+              "est_cost_php": 42,
+              "ingredients": [
+                {
+                  "item": "squash",
+                  "qty": "1/4 small",
+                  "est_price_php": 15
+                },
+                {
+                  "item": "sitaw",
+                  "qty": "1/2 bundle",
+                  "est_price_php": 8
+                },
+                {
+                  "item": "garlic",
+                  "qty": "2 cloves",
+                  "est_price_php": 3
+                },
+                {
+                  "item": "cooking oil",
+                  "qty": "1 tsp",
+                  "est_price_php": 4
+                },
+                {
+                  "item": "rice",
+                  "qty": "1 cup",
+                  "est_price_php": 12
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "dinner",
+          "options": [
+            {
+              "dish": "Tortang Dilis",
+              "est_cost_php": 31,
+              "ingredients": [
+                {
+                  "item": "dilis",
+                  "qty": "1/4 cup",
+                  "est_price_php": 9
+                },
+                {
+                  "item": "egg",
+                  "qty": "1 pc",
+                  "est_price_php": 9
+                },
+                {
+                  "item": "flour",
+                  "qty": "1 tbsp",
+                  "est_price_php": 3
+                },
+                {
+                  "item": "cooking oil",
+                  "qty": "1 tbsp",
+                  "est_price_php": 5
+                },
+                {
+                  "item": "rice",
+                  "qty": "1/2 cup",
+                  "est_price_php": 5
+                }
+              ]
+            },
+            {
+              "dish": "Ginisang Togue",
+              "est_cost_php": 34,
+              "ingredients": [
+                {
+                  "item": "togue",
+                  "qty": "1/4 kg",
+                  "est_price_php": 15
+                },
+                {
+                  "item": "tokwa",
+                  "qty": "1/2 pc",
+                  "est_price_php": 10
+                },
+                {
+                  "item": "garlic",
+                  "qty": "2 cloves",
+                  "est_price_php": 3
+                },
+                {
+                  "item": "soy sauce",
+                  "qty": "1 tsp",
+                  "est_price_php": 2
+                },
+                {
+                  "item": "carrot",
+                  "qty": "small",
+                  "est_price_php": 4
+                }
+              ]
+            },
+            {
+              "dish": "Egg Drop Soup",
+              "est_cost_php": 30,
+              "ingredients": [
+                {
+                  "item": "egg",
+                  "qty": "1 pc",
+                  "est_price_php": 10
+                },
+                {
+                  "item": "misua noodles",
+                  "qty": "1/2 bundle",
+                  "est_price_php": 8
+                },
+                {
+                  "item": "garlic",
+                  "qty": "1 clove",
+                  "est_price_php": 2
+                },
+                {
+                  "item": "green onion",
+                  "qty": "1 stalk",
+                  "est_price_php": 5
+                },
+                {
+                  "item": "rice",
+                  "qty": "1/2 cup",
+                  "est_price_php": 5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "meals": [
+        {
+          "type": "breakfast",
+          "options": [
+            {
+              "dish": "Hotcakes",
+              "est_cost_php": 23,
+              "ingredients": [
+                {
+                  "item": "pancake mix",
+                  "qty": "1/2 cup",
+                  "est_price_php": 9
+                },
+                {
+                  "item": "egg",
+                  "qty": "1 pc",
+                  "est_price_php": 9
+                },
+                {
+                  "item": "sugar",
+                  "qty": "1 tsp",
+                  "est_price_php": 2
+                },
+                {
+                  "item": "cooking oil",
+                  "qty": "1 tsp",
+                  "est_price_php": 3
+                }
+              ]
+            },
+            {
+              "dish": "Boiled Egg and Rice",
+              "est_cost_php": 25,
+              "ingredients": [
+                {
+                  "item": "egg",
+                  "qty": "1 pc",
+                  "est_price_php": 10
+                },
+                {
+                  "item": "rice",
+                  "qty": "1 cup",
+                  "est_price_php": 12
+                },
+                {
+                  "item": "salt",
+                  "qty": "pinch",
+                  "est_price_php": 1
+                },
+                {
+                  "item": "tomato",
+                  "qty": "1 small",
+                  "est_price_php": 2
+                }
+              ]
+            },
+            {
+              "dish": "Pandekoko",
+              "est_cost_php": 28,
+              "ingredients": [
+                {
+                  "item": "pandesal",
+                  "qty": "3 pcs",
+                  "est_price_php": 12
+                },
+                {
+                  "item": "coconut jam",
+                  "qty": "1 tbsp",
+                  "est_price_php": 10
+                },
+                {
+                  "item": "banana",
+                  "qty": "1 small",
+                  "est_price_php": 6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lunch",
+          "options": [
+            {
+              "dish": "Giniling with Potato",
+              "est_cost_php": 41,
+              "ingredients": [
+                {
+                  "item": "ground pork",
+                  "qty": "1/4 kg",
+                  "est_price_php": 21
+                },
+                {
+                  "item": "potato",
+                  "qty": "1 small",
+                  "est_price_php": 10
+                },
+                {
+                  "item": "tomato sauce",
+                  "qty": "2 tbsp",
+                  "est_price_php": 5
+                },
+                {
+                  "item": "garlic",
+                  "qty": "2 cloves",
+                  "est_price_php": 2
+                },
+                {
+                  "item": "rice",
+                  "qty": "1 cup",
+                  "est_price_php": 3
+                }
+              ]
+            },
+            {
+              "dish": "Tuna Guisado",
+              "est_cost_php": 45,
+              "ingredients": [
+                {
+                  "item": "canned tuna",
+                  "qty": "1 small can",
+                  "est_price_php": 30
+                },
+                {
+                  "item": "onion",
+                  "qty": "1 small",
+                  "est_price_php": 5
+                },
+                {
+                  "item": "garlic",
+                  "qty": "1 clove",
+                  "est_price_php": 2
+                },
+                {
+                  "item": "egg",
+                  "qty": "1/2 pc",
+                  "est_price_php": 3
+                },
+                {
+                  "item": "rice",
+                  "qty": "1 cup",
+                  "est_price_php": 5
+                }
+              ]
+            },
+            {
+              "dish": "Mongo Sprout Stir-fry",
+              "est_cost_php": 40,
+              "ingredients": [
+                {
+                  "item": "togue",
+                  "qty": "1/4 kg",
+                  "est_price_php": 15
+                },
+                {
+                  "item": "carrot",
+                  "qty": "1 small",
+                  "est_price_php": 8
+                },
+                {
+                  "item": "garlic",
+                  "qty": "2 cloves",
+                  "est_price_php": 3
+                },
+                {
+                  "item": "cooking oil",
+                  "qty": "1 tsp",
+                  "est_price_php": 2
+                },
+                {
+                  "item": "rice",
+                  "qty": "1 cup",
+                  "est_price_php": 12
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "dinner",
+          "options": [
+            {
+              "dish": "Tinolang Tahong",
+              "est_cost_php": 43,
+              "ingredients": [
+                {
+                  "item": "tahong",
+                  "qty": "1/4 kg",
+                  "est_price_php": 23
+                },
+                {
+                  "item": "ginger",
+                  "qty": "small piece",
+                  "est_price_php": 4
+                },
+                {
+                  "item": "malunggay",
+                  "qty": "small bundle",
+                  "est_price_php": 6
+                },
+                {
+                  "item": "garlic",
+                  "qty": "2 cloves",
+                  "est_price_php": 2
+                },
+                {
+                  "item": "rice",
+                  "qty": "1 cup",
+                  "est_price_php": 8
+                }
+              ]
+            },
+            {
+              "dish": "Pritong Talong",
+              "est_cost_php": 35,
+              "ingredients": [
+                {
+                  "item": "eggplant",
+                  "qty": "2 small",
+                  "est_price_php": 18
+                },
+                {
+                  "item": "egg",
+                  "qty": "1 pc",
+                  "est_price_php": 10
+                },
+                {
+                  "item": "cooking oil",
+                  "qty": "1 tbsp",
+                  "est_price_php": 5
+                },
+                {
+                  "item": "salt",
+                  "qty": "pinch",
+                  "est_price_php": 2
+                }
+              ]
+            },
+            {
+              "dish": "Sopas Simple",
+              "est_cost_php": 42,
+              "ingredients": [
+                {
+                  "item": "macaroni",
+                  "qty": "1/2 cup",
+                  "est_price_php": 12
+                },
+                {
+                  "item": "evaporated milk",
+                  "qty": "1/4 cup",
+                  "est_price_php": 12
+                },
+                {
+                  "item": "carrot",
+                  "qty": "small",
+                  "est_price_php": 8
+                },
+                {
+                  "item": "garlic",
+                  "qty": "1 clove",
+                  "est_price_php": 2
+                },
+                {
+                  "item": "cabbage",
+                  "qty": "small piece",
+                  "est_price_php": 8
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "meals": [
+        {
+          "type": "breakfast",
+          "options": [
+            {
+              "dish": "Kape at Pandesal",
+              "est_cost_php": 18,
+              "ingredients": [
+                {
+                  "item": "pandesal",
+                  "qty": "3 pcs",
+                  "est_price_php": 6
+                },
+                {
+                  "item": "instant coffee",
+                  "qty": "1 sachet",
+                  "est_price_php": 7
+                },
+                {
+                  "item": "sugar",
+                  "qty": "1 tsp",
+                  "est_price_php": 2
+                },
+                {
+                  "item": "margarine",
+                  "qty": "1 tsp",
+                  "est_price_php": 3
+                }
+              ]
+            },
+            {
+              "dish": "Egg Sandwich",
+              "est_cost_php": 30,
+              "ingredients": [
+                {
+                  "item": "bread",
+                  "qty": "2 slices",
+                  "est_price_php": 12
+                },
+                {
+                  "item": "egg",
+                  "qty": "1 pc",
+                  "est_price_php": 10
+                },
+                {
+                  "item": "mayonnaise",
+                  "qty": "1 tbsp",
+                  "est_price_php": 6
+                },
+                {
+                  "item": "salt",
+                  "qty": "pinch",
+                  "est_price_php": 2
+                }
+              ]
+            },
+            {
+              "dish": "Lugaw with Tofu",
+              "est_cost_php": 28,
+              "ingredients": [
+                {
+                  "item": "rice",
+                  "qty": "1/2 cup",
+                  "est_price_php": 12
+                },
+                {
+                  "item": "tokwa",
+                  "qty": "1/2 pc",
+                  "est_price_php": 10
+                },
+                {
+                  "item": "garlic",
+                  "qty": "2 cloves",
+                  "est_price_php": 3
+                },
+                {
+                  "item": "soy sauce",
+                  "qty": "1 tsp",
+                  "est_price_php": 3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lunch",
+          "options": [
+            {
+              "dish": "Chicken Nilaga",
+              "est_cost_php": 51,
+              "ingredients": [
+                {
+                  "item": "chicken",
+                  "qty": "1/4 kg",
+                  "est_price_php": 28
+                },
+                {
+                  "item": "potato",
+                  "qty": "1 small",
+                  "est_price_php": 10
+                },
+                {
+                  "item": "pechay",
+                  "qty": "1/2 bundle",
+                  "est_price_php": 8
+                },
+                {
+                  "item": "onion",
+                  "qty": "1 small",
+                  "est_price_php": 3
+                },
+                {
+                  "item": "rice",
+                  "qty": "1 cup",
+                  "est_price_php": 2
+                }
+              ]
+            },
+            {
+              "dish": "Ginisang Upo",
+              "est_cost_php": 36,
+              "ingredients": [
+                {
+                  "item": "upo",
+                  "qty": "1 small",
+                  "est_price_php": 18
+                },
+                {
+                  "item": "tomato",
+                  "qty": "1 pc",
+                  "est_price_php": 5
+                },
+                {
+                  "item": "garlic",
+                  "qty": "2 cloves",
+                  "est_price_php": 3
+                },
+                {
+                  "item": "cooking oil",
+                  "qty": "1 tsp",
+                  "est_price_php": 3
+                },
+                {
+                  "item": "rice",
+                  "qty": "1 cup",
+                  "est_price_php": 7
+                }
+              ]
+            },
+            {
+              "dish": "Pork Sinigang",
+              "est_cost_php": 60,
+              "ingredients": [
+                {
+                  "item": "pork",
+                  "qty": "1/4 kg",
+                  "est_price_php": 38
+                },
+                {
+                  "item": "kangkong",
+                  "qty": "1 bundle",
+                  "est_price_php": 8
+                },
+                {
+                  "item": "tomato",
+                  "qty": "1 pc",
+                  "est_price_php": 5
+                },
+                {
+                  "item": "sinigang mix",
+                  "qty": "1/2 pack",
+                  "est_price_php": 7
+                },
+                {
+                  "item": "rice",
+                  "qty": "1 cup",
+                  "est_price_php": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "dinner",
+          "options": [
+            {
+              "dish": "Togue Guisado",
+              "est_cost_php": 25,
+              "ingredients": [
+                {
+                  "item": "togue",
+                  "qty": "1/4 kg",
+                  "est_price_php": 8
+                },
+                {
+                  "item": "carrot",
+                  "qty": "1 small",
+                  "est_price_php": 8
+                },
+                {
+                  "item": "garlic",
+                  "qty": "2 cloves",
+                  "est_price_php": 3
+                },
+                {
+                  "item": "cooking oil",
+                  "qty": "1 tsp",
+                  "est_price_php": 3
+                },
+                {
+                  "item": "soy sauce",
+                  "qty": "1 tsp",
+                  "est_price_php": 3
+                }
+              ]
+            },
+            {
+              "dish": "Daing na Bangus",
+              "est_cost_php": 55,
+              "ingredients": [
+                {
+                  "item": "bangus",
+                  "qty": "1/4 kg",
+                  "est_price_php": 35
+                },
+                {
+                  "item": "vinegar",
+                  "qty": "2 tbsp",
+                  "est_price_php": 3
+                },
+                {
+                  "item": "garlic",
+                  "qty": "2 cloves",
+                  "est_price_php": 3
+                },
+                {
+                  "item": "pepper",
+                  "qty": "pinch",
+                  "est_price_php": 2
+                },
+                {
+                  "item": "rice",
+                  "qty": "1 cup",
+                  "est_price_php": 12
+                }
+              ]
+            },
+            {
+              "dish": "Egg Sarciado",
+              "est_cost_php": 38,
+              "ingredients": [
+                {
+                  "item": "egg",
+                  "qty": "2 pcs",
+                  "est_price_php": 20
+                },
+                {
+                  "item": "tomato",
+                  "qty": "1 pc",
+                  "est_price_php": 5
+                },
+                {
+                  "item": "onion",
+                  "qty": "1 small",
+                  "est_price_php": 5
+                },
+                {
+                  "item": "garlic",
+                  "qty": "1 clove",
+                  "est_price_php": 2
+                },
+                {
+                  "item": "rice",
+                  "qty": "1/2 cup",
+                  "est_price_php": 6
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "meals": [
+        {
+          "type": "breakfast",
+          "options": [
+            {
+              "dish": "Arroz Caldo",
+              "est_cost_php": 29,
+              "ingredients": [
+                {
+                  "item": "rice",
+                  "qty": "1/2 cup",
+                  "est_price_php": 10
+                },
+                {
+                  "item": "chicken",
+                  "qty": "50 g",
+                  "est_price_php": 11
+                },
+                {
+                  "item": "ginger",
+                  "qty": "small piece",
+                  "est_price_php": 3
+                },
+                {
+                  "item": "garlic",
+                  "qty": "2 cloves",
+                  "est_price_php": 3
+                },
+                {
+                  "item": "egg",
+                  "qty": "1/2 pc",
+                  "est_price_php": 2
+                }
+              ]
+            },
+            {
+              "dish": "Tapsilog Tipid",
+              "est_cost_php": 45,
+              "ingredients": [
+                {
+                  "item": "beef tapa",
+                  "qty": "50 g",
+                  "est_price_php": 25
+                },
+                {
+                  "item": "egg",
+                  "qty": "1 pc",
+                  "est_price_php": 10
+                },
+                {
+                  "item": "rice",
+                  "qty": "1 cup",
+                  "est_price_php": 8
+                },
+                {
+                  "item": "garlic",
+                  "qty": "1 clove",
+                  "est_price_php": 2
+                }
+              ]
+            },
+            {
+              "dish": "Corned Beef Rice",
+              "est_cost_php": 40,
+              "ingredients": [
+                {
+                  "item": "corned beef",
+                  "qty": "1/4 can",
+                  "est_price_php": 20
+                },
+                {
+                  "item": "egg",
+                  "qty": "1 pc",
+                  "est_price_php": 10
+                },
+                {
+                  "item": "rice",
+                  "qty": "1 cup",
+                  "est_price_php": 8
+                },
+                {
+                  "item": "onion",
+                  "qty": "1 small",
+                  "est_price_php": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lunch",
+          "options": [
+            {
+              "dish": "Pinakbet",
+              "est_cost_php": 39,
+              "ingredients": [
+                {
+                  "item": "squash",
+                  "qty": "1/4 small",
+                  "est_price_php": 9
+                },
+                {
+                  "item": "okra",
+                  "qty": "3 pcs",
+                  "est_price_php": 10
+                },
+                {
+                  "item": "eggplant",
+                  "qty": "1 small",
+                  "est_price_php": 10
+                },
+                {
+                  "item": "bagoong",
+                  "qty": "1 tbsp",
+                  "est_price_php": 5
+                },
+                {
+                  "item": "rice",
+                  "qty": "1 cup",
+                  "est_price_php": 5
+                }
+              ]
+            },
+            {
+              "dish": "Laing Simple",
+              "est_cost_php": 42,
+              "ingredients": [
+                {
+                  "item": "dried gabi leaves",
+                  "qty": "1 pack",
+                  "est_price_php": 20
+                },
+                {
+                  "item": "coconut milk",
+                  "qty": "1/2 cup",
+                  "est_price_php": 15
+                },
+                {
+                  "item": "chili",
+                  "qty": "1 pc",
+                  "est_price_php": 2
+                },
+                {
+                  "item": "garlic",
+                  "qty": "1 clove",
+                  "est_price_php": 2
+                },
+                {
+                  "item": "ginger",
+                  "qty": "small",
+                  "est_price_php": 3
+                }
+              ]
+            },
+            {
+              "dish": "Fish Tinapa Rice",
+              "est_cost_php": 48,
+              "ingredients": [
+                {
+                  "item": "tinapa",
+                  "qty": "1 pc",
+                  "est_price_php": 30
+                },
+                {
+                  "item": "tomato",
+                  "qty": "1 pc",
+                  "est_price_php": 5
+                },
+                {
+                  "item": "rice",
+                  "qty": "1 cup",
+                  "est_price_php": 10
+                },
+                {
+                  "item": "salt",
+                  "qty": "pinch",
+                  "est_price_php": 1
+                },
+                {
+                  "item": "onion",
+                  "qty": "1 small",
+                  "est_price_php": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "dinner",
+          "options": [
+            {
+              "dish": "Lumpiang Gulay",
+              "est_cost_php": 32,
+              "ingredients": [
+                {
+                  "item": "lumpia wrapper",
+                  "qty": "3 pcs",
+                  "est_price_php": 7
+                },
+                {
+                  "item": "cabbage",
+                  "qty": "small piece",
+                  "est_price_php": 7
+                },
+                {
+                  "item": "carrot",
+                  "qty": "1 small",
+                  "est_price_php": 8
+                },
+                {
+                  "item": "garlic",
+                  "qty": "2 cloves",
+                  "est_price_php": 3
+                },
+                {
+                  "item": "cooking oil",
+                  "qty": "1 tbsp",
+                  "est_price_php": 7
+                }
+              ]
+            },
+            {
+              "dish": "Munggo Guisado",
+              "est_cost_php": 40,
+              "ingredients": [
+                {
+                  "item": "monggo",
+                  "qty": "1/2 cup",
+                  "est_price_php": 15
+                },
+                {
+                  "item": "ampalaya leaves",
+                  "qty": "small bundle",
+                  "est_price_php": 10
+                },
+                {
+                  "item": "garlic",
+                  "qty": "2 cloves",
+                  "est_price_php": 3
+                },
+                {
+                  "item": "onion",
+                  "qty": "1 small",
+                  "est_price_php": 5
+                },
+                {
+                  "item": "cooking oil",
+                  "qty": "1 tsp",
+                  "est_price_php": 7
+                }
+              ]
+            },
+            {
+              "dish": "Tokwa Sisig Style",
+              "est_cost_php": 36,
+              "ingredients": [
+                {
+                  "item": "tokwa",
+                  "qty": "1 pc",
+                  "est_price_php": 20
+                },
+                {
+                  "item": "onion",
+                  "qty": "1 small",
+                  "est_price_php": 5
+                },
+                {
+                  "item": "calamansi",
+                  "qty": "1 pc",
+                  "est_price_php": 5
+                },
+                {
+                  "item": "soy sauce",
+                  "qty": "1 tbsp",
+                  "est_price_php": 3
+                },
+                {
+                  "item": "chili",
+                  "qty": "1 pc",
+                  "est_price_php": 3
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,506 @@
+{
+  "Champorado": {
+    "cookTimeMinutes": 25,
+    "steps": [
+      "Prepare the ingredients: wash/cut glutinous rice, cocoa powder, sugar, and set aside the rest.",
+      "Saute garlic/onion if used, add glutinous rice, and cook until done.",
+      "Taste, adjust seasoning if needed, and serve hot."
+    ]
+  },
+  "Lugaw with Egg": {
+    "cookTimeMinutes": 25,
+    "steps": [
+      "Prepare the ingredients: wash/cut rice, egg, garlic, and set aside the rest.",
+      "Boil water or broth, add rice, and simmer until soft and flavorful.",
+      "Taste, adjust seasoning if needed, and serve hot."
+    ]
+  },
+  "Pandesal with Egg": {
+    "cookTimeMinutes": 10,
+    "steps": [
+      "Prepare the ingredients: wash/cut pandesal, egg, cooking oil, and set aside the rest.",
+      "Assemble or heat the pandesal as needed and prepare the side.",
+      "Taste, adjust seasoning if needed, and serve hot."
+    ]
+  },
+  "Monggo with Malunggay": {
+    "cookTimeMinutes": 25,
+    "steps": [
+      "Prepare the ingredients: wash/cut monggo, malunggay, garlic, and set aside the rest.",
+      "Saute garlic/onion if used, add monggo, and cook until done.",
+      "Taste, adjust seasoning if needed, and serve hot."
+    ]
+  },
+  "Ginisang Ampalaya": {
+    "cookTimeMinutes": 15,
+    "steps": [
+      "Prepare the ingredients: wash/cut ampalaya, egg, tomato, and set aside the rest.",
+      "Saute garlic/onion if used, add ampalaya, and cook until done.",
+      "Taste, adjust seasoning if needed, and serve hot."
+    ]
+  },
+  "Sardinas with Rice": {
+    "cookTimeMinutes": 15,
+    "steps": [
+      "Prepare the ingredients: wash/cut canned sardines, onion, garlic, and set aside the rest.",
+      "Saute garlic/onion if used, add canned sardines, and cook until done.",
+      "Taste, adjust seasoning if needed, and serve hot with rice."
+    ]
+  },
+  "Ginisang Kangkong": {
+    "cookTimeMinutes": 15,
+    "steps": [
+      "Prepare the ingredients: wash/cut kangkong, garlic, soy sauce, and set aside the rest.",
+      "Saute garlic/onion if used, add kangkong, and cook until done.",
+      "Taste, adjust seasoning if needed, and serve hot."
+    ]
+  },
+  "Eggplant Omelet": {
+    "cookTimeMinutes": 10,
+    "steps": [
+      "Prepare the ingredients: wash/cut eggplant, egg, cooking oil, and set aside the rest.",
+      "Heat a little oil in a pan and cook the eggplant mixture until golden.",
+      "Taste, adjust seasoning if needed, and serve hot."
+    ]
+  },
+  "Misua Soup": {
+    "cookTimeMinutes": 25,
+    "steps": [
+      "Prepare the ingredients: wash/cut misua noodles, egg, garlic, and set aside the rest.",
+      "Boil water or broth, add misua noodles, and simmer until soft and flavorful.",
+      "Taste, adjust seasoning if needed, and serve hot."
+    ]
+  },
+  "Tuyo with Rice": {
+    "cookTimeMinutes": 15,
+    "steps": [
+      "Prepare the ingredients: wash/cut dried tuyo, rice, tomato.",
+      "Saute garlic/onion if used, add dried tuyo, and cook until done.",
+      "Taste, adjust seasoning if needed, and serve hot with rice."
+    ]
+  },
+  "Oatmeal with Banana": {
+    "cookTimeMinutes": 15,
+    "steps": [
+      "Prepare the ingredients: wash/cut oats, banana, sugar, and set aside the rest.",
+      "Saute garlic/onion if used, add oats, and cook until done.",
+      "Taste, adjust seasoning if needed, and serve hot."
+    ]
+  },
+  "Egg Fried Rice": {
+    "cookTimeMinutes": 10,
+    "steps": [
+      "Prepare the ingredients: wash/cut rice, egg, garlic, and set aside the rest.",
+      "Heat a little oil in a pan and cook the rice mixture until golden.",
+      "Taste, adjust seasoning if needed, and serve hot."
+    ]
+  },
+  "Ginisang Sitaw": {
+    "cookTimeMinutes": 15,
+    "steps": [
+      "Prepare the ingredients: wash/cut sitaw, ground pork, garlic, and set aside the rest.",
+      "Saute garlic/onion if used, add sitaw, and cook until done.",
+      "Taste, adjust seasoning if needed, and serve hot."
+    ]
+  },
+  "Adobong Kangkong": {
+    "cookTimeMinutes": 30,
+    "steps": [
+      "Prepare the ingredients: wash/cut kangkong, garlic, soy sauce, and set aside the rest.",
+      "Combine kangkong with the seasoning, then simmer until tender and the sauce is reduced.",
+      "Taste, adjust seasoning if needed, and serve hot."
+    ]
+  },
+  "Tokwa with Rice": {
+    "cookTimeMinutes": 15,
+    "steps": [
+      "Prepare the ingredients: wash/cut tokwa, soy sauce, onion, and set aside the rest.",
+      "Saute garlic/onion if used, add tokwa, and cook until done.",
+      "Taste, adjust seasoning if needed, and serve hot with rice."
+    ]
+  },
+  "Chicken Tinola": {
+    "cookTimeMinutes": 25,
+    "steps": [
+      "Prepare the ingredients: wash/cut chicken, sayote, ginger, and set aside the rest.",
+      "Boil the chicken until tender, then add vegetables and seasoning.",
+      "Taste, adjust seasoning if needed, and serve hot."
+    ]
+  },
+  "Ginisang Pechay": {
+    "cookTimeMinutes": 15,
+    "steps": [
+      "Prepare the ingredients: wash/cut pechay, garlic, cooking oil, and set aside the rest.",
+      "Saute garlic/onion if used, add pechay, and cook until done.",
+      "Taste, adjust seasoning if needed, and serve hot."
+    ]
+  },
+  "Sardine Omelet": {
+    "cookTimeMinutes": 10,
+    "steps": [
+      "Prepare the ingredients: wash/cut canned sardines, egg, onion, and set aside the rest.",
+      "Heat a little oil in a pan and cook the canned sardines mixture until golden.",
+      "Taste, adjust seasoning if needed, and serve hot."
+    ]
+  },
+  "Banana Cue Rice": {
+    "cookTimeMinutes": 15,
+    "steps": [
+      "Prepare the ingredients: wash/cut saba banana, brown sugar, rice.",
+      "Saute garlic/onion if used, add saba banana, and cook until done.",
+      "Taste, adjust seasoning if needed, and serve hot with rice."
+    ]
+  },
+  "Pandesal with Peanut": {
+    "cookTimeMinutes": 10,
+    "steps": [
+      "Prepare the ingredients: wash/cut pandesal, peanut butter, banana.",
+      "Assemble or heat the pandesal as needed and prepare the side.",
+      "Taste, adjust seasoning if needed, and serve hot."
+    ]
+  },
+  "Lugaw Plain": {
+    "cookTimeMinutes": 25,
+    "steps": [
+      "Prepare the ingredients: wash/cut rice, garlic, ginger, and set aside the rest.",
+      "Boil water or broth, add rice, and simmer until soft and flavorful.",
+      "Taste, adjust seasoning if needed, and serve hot."
+    ]
+  },
+  "Pork Adobo": {
+    "cookTimeMinutes": 30,
+    "steps": [
+      "Prepare the ingredients: wash/cut pork, soy sauce, vinegar, and set aside the rest.",
+      "Combine pork with the seasoning, then simmer until tender and the sauce is reduced.",
+      "Taste, adjust seasoning if needed, and serve hot."
+    ]
+  },
+  "Chicken Adobo": {
+    "cookTimeMinutes": 30,
+    "steps": [
+      "Prepare the ingredients: wash/cut chicken, soy sauce, vinegar, and set aside the rest.",
+      "Combine chicken with the seasoning, then simmer until tender and the sauce is reduced.",
+      "Taste, adjust seasoning if needed, and serve hot."
+    ]
+  },
+  "Tokwa Adobo": {
+    "cookTimeMinutes": 30,
+    "steps": [
+      "Prepare the ingredients: wash/cut tokwa, soy sauce, vinegar, and set aside the rest.",
+      "Combine tokwa with the seasoning, then simmer until tender and the sauce is reduced.",
+      "Taste, adjust seasoning if needed, and serve hot."
+    ]
+  },
+  "Ginisang Repolyo": {
+    "cookTimeMinutes": 15,
+    "steps": [
+      "Prepare the ingredients: wash/cut cabbage, carrot, garlic, and set aside the rest.",
+      "Saute garlic/onion if used, add cabbage, and cook until done.",
+      "Taste, adjust seasoning if needed, and serve hot."
+    ]
+  },
+  "Tortang Talong": {
+    "cookTimeMinutes": 10,
+    "steps": [
+      "Prepare the ingredients: wash/cut eggplant, egg, cooking oil, and set aside the rest.",
+      "Heat a little oil in a pan and cook the eggplant mixture until golden.",
+      "Taste, adjust seasoning if needed, and serve hot."
+    ]
+  },
+  "Upo Guisado": {
+    "cookTimeMinutes": 15,
+    "steps": [
+      "Prepare the ingredients: wash/cut upo, tomato, garlic, and set aside the rest.",
+      "Saute garlic/onion if used, add upo, and cook until done.",
+      "Taste, adjust seasoning if needed, and serve hot."
+    ]
+  },
+  "Sinangag with Egg": {
+    "cookTimeMinutes": 15,
+    "steps": [
+      "Prepare the ingredients: wash/cut rice, egg, garlic, and set aside the rest.",
+      "Saute garlic/onion if used, add rice, and cook until done.",
+      "Taste, adjust seasoning if needed, and serve hot."
+    ]
+  },
+  "Pandesal with Kesong Puti": {
+    "cookTimeMinutes": 10,
+    "steps": [
+      "Prepare the ingredients: wash/cut pandesal, kesong puti, tomato.",
+      "Assemble or heat the pandesal as needed and prepare the side.",
+      "Taste, adjust seasoning if needed, and serve hot."
+    ]
+  },
+  "Champorado Tuyo": {
+    "cookTimeMinutes": 25,
+    "steps": [
+      "Prepare the ingredients: wash/cut glutinous rice, cocoa powder, sugar, and set aside the rest.",
+      "Saute garlic/onion if used, add glutinous rice, and cook until done.",
+      "Taste, adjust seasoning if needed, and serve hot."
+    ]
+  },
+  "Sinigang na Bangus": {
+    "cookTimeMinutes": 25,
+    "steps": [
+      "Prepare the ingredients: wash/cut bangus, kangkong, tomato, and set aside the rest.",
+      "Boil the bangus until tender, then add vegetables and seasoning.",
+      "Taste, adjust seasoning if needed, and serve hot."
+    ]
+  },
+  "Paksiw na Galunggong": {
+    "cookTimeMinutes": 30,
+    "steps": [
+      "Prepare the ingredients: wash/cut galunggong, vinegar, ginger, and set aside the rest.",
+      "Combine galunggong with the seasoning, then simmer until tender and the sauce is reduced.",
+      "Taste, adjust seasoning if needed, and serve hot."
+    ]
+  },
+  "Ginisang Kalabasa": {
+    "cookTimeMinutes": 15,
+    "steps": [
+      "Prepare the ingredients: wash/cut squash, sitaw, garlic, and set aside the rest.",
+      "Saute garlic/onion if used, add squash, and cook until done.",
+      "Taste, adjust seasoning if needed, and serve hot."
+    ]
+  },
+  "Tortang Dilis": {
+    "cookTimeMinutes": 10,
+    "steps": [
+      "Prepare the ingredients: wash/cut dilis, egg, flour, and set aside the rest.",
+      "Heat a little oil in a pan and cook the dilis mixture until golden.",
+      "Taste, adjust seasoning if needed, and serve hot."
+    ]
+  },
+  "Ginisang Togue": {
+    "cookTimeMinutes": 15,
+    "steps": [
+      "Prepare the ingredients: wash/cut togue, tokwa, garlic, and set aside the rest.",
+      "Saute garlic/onion if used, add togue, and cook until done.",
+      "Taste, adjust seasoning if needed, and serve hot."
+    ]
+  },
+  "Egg Drop Soup": {
+    "cookTimeMinutes": 25,
+    "steps": [
+      "Prepare the ingredients: wash/cut egg, misua noodles, garlic, and set aside the rest.",
+      "Boil water or broth, add egg, and simmer until soft and flavorful.",
+      "Taste, adjust seasoning if needed, and serve hot."
+    ]
+  },
+  "Hotcakes": {
+    "cookTimeMinutes": 10,
+    "steps": [
+      "Prepare the ingredients: wash/cut pancake mix, egg, sugar, and set aside the rest.",
+      "Saute garlic/onion if used, add pancake mix, and cook until done.",
+      "Taste, adjust seasoning if needed, and serve hot."
+    ]
+  },
+  "Boiled Egg and Rice": {
+    "cookTimeMinutes": 15,
+    "steps": [
+      "Prepare the ingredients: wash/cut egg, rice, salt, and set aside the rest.",
+      "Saute garlic/onion if used, add egg, and cook until done.",
+      "Taste, adjust seasoning if needed, and serve hot with rice."
+    ]
+  },
+  "Pandekoko": {
+    "cookTimeMinutes": 15,
+    "steps": [
+      "Prepare the ingredients: wash/cut pandesal, coconut jam, banana.",
+      "Saute garlic/onion if used, add pandesal, and cook until done.",
+      "Taste, adjust seasoning if needed, and serve hot."
+    ]
+  },
+  "Giniling with Potato": {
+    "cookTimeMinutes": 15,
+    "steps": [
+      "Prepare the ingredients: wash/cut ground pork, potato, tomato sauce, and set aside the rest.",
+      "Saute garlic/onion if used, add ground pork, and cook until done.",
+      "Taste, adjust seasoning if needed, and serve hot."
+    ]
+  },
+  "Tuna Guisado": {
+    "cookTimeMinutes": 15,
+    "steps": [
+      "Prepare the ingredients: wash/cut canned tuna, onion, garlic, and set aside the rest.",
+      "Saute garlic/onion if used, add canned tuna, and cook until done.",
+      "Taste, adjust seasoning if needed, and serve hot."
+    ]
+  },
+  "Mongo Sprout Stir-fry": {
+    "cookTimeMinutes": 15,
+    "steps": [
+      "Prepare the ingredients: wash/cut togue, carrot, garlic, and set aside the rest.",
+      "Saute garlic/onion if used, add togue, and cook until done.",
+      "Taste, adjust seasoning if needed, and serve hot."
+    ]
+  },
+  "Tinolang Tahong": {
+    "cookTimeMinutes": 25,
+    "steps": [
+      "Prepare the ingredients: wash/cut tahong, ginger, malunggay, and set aside the rest.",
+      "Boil the tahong until tender, then add vegetables and seasoning.",
+      "Taste, adjust seasoning if needed, and serve hot."
+    ]
+  },
+  "Pritong Talong": {
+    "cookTimeMinutes": 10,
+    "steps": [
+      "Prepare the ingredients: wash/cut eggplant, egg, cooking oil, and set aside the rest.",
+      "Heat a little oil in a pan and cook the eggplant mixture until golden.",
+      "Taste, adjust seasoning if needed, and serve hot."
+    ]
+  },
+  "Sopas Simple": {
+    "cookTimeMinutes": 25,
+    "steps": [
+      "Prepare the ingredients: wash/cut macaroni, evaporated milk, carrot, and set aside the rest.",
+      "Boil water or broth, add macaroni, and simmer until soft and flavorful.",
+      "Taste, adjust seasoning if needed, and serve hot."
+    ]
+  },
+  "Kape at Pandesal": {
+    "cookTimeMinutes": 10,
+    "steps": [
+      "Prepare the ingredients: wash/cut pandesal, instant coffee, sugar, and set aside the rest.",
+      "Assemble or heat the pandesal as needed and prepare the side.",
+      "Taste, adjust seasoning if needed, and serve hot."
+    ]
+  },
+  "Egg Sandwich": {
+    "cookTimeMinutes": 10,
+    "steps": [
+      "Prepare the ingredients: wash/cut bread, egg, mayonnaise, and set aside the rest.",
+      "Assemble or heat the bread as needed and prepare the side.",
+      "Taste, adjust seasoning if needed, and serve hot."
+    ]
+  },
+  "Lugaw with Tofu": {
+    "cookTimeMinutes": 25,
+    "steps": [
+      "Prepare the ingredients: wash/cut rice, tokwa, garlic, and set aside the rest.",
+      "Boil water or broth, add rice, and simmer until soft and flavorful.",
+      "Taste, adjust seasoning if needed, and serve hot."
+    ]
+  },
+  "Chicken Nilaga": {
+    "cookTimeMinutes": 25,
+    "steps": [
+      "Prepare the ingredients: wash/cut chicken, potato, pechay, and set aside the rest.",
+      "Boil the chicken until tender, then add vegetables and seasoning.",
+      "Taste, adjust seasoning if needed, and serve hot."
+    ]
+  },
+  "Ginisang Upo": {
+    "cookTimeMinutes": 15,
+    "steps": [
+      "Prepare the ingredients: wash/cut upo, tomato, garlic, and set aside the rest.",
+      "Saute garlic/onion if used, add upo, and cook until done.",
+      "Taste, adjust seasoning if needed, and serve hot."
+    ]
+  },
+  "Pork Sinigang": {
+    "cookTimeMinutes": 25,
+    "steps": [
+      "Prepare the ingredients: wash/cut pork, kangkong, tomato, and set aside the rest.",
+      "Boil the pork until tender, then add vegetables and seasoning.",
+      "Taste, adjust seasoning if needed, and serve hot."
+    ]
+  },
+  "Togue Guisado": {
+    "cookTimeMinutes": 15,
+    "steps": [
+      "Prepare the ingredients: wash/cut togue, carrot, garlic, and set aside the rest.",
+      "Saute garlic/onion if used, add togue, and cook until done.",
+      "Taste, adjust seasoning if needed, and serve hot."
+    ]
+  },
+  "Daing na Bangus": {
+    "cookTimeMinutes": 30,
+    "steps": [
+      "Prepare the ingredients: wash/cut bangus, vinegar, garlic, and set aside the rest.",
+      "Saute garlic/onion if used, add bangus, and cook until done.",
+      "Taste, adjust seasoning if needed, and serve hot."
+    ]
+  },
+  "Egg Sarciado": {
+    "cookTimeMinutes": 15,
+    "steps": [
+      "Prepare the ingredients: wash/cut egg, tomato, onion, and set aside the rest.",
+      "Saute garlic/onion if used, add egg, and cook until done.",
+      "Taste, adjust seasoning if needed, and serve hot."
+    ]
+  },
+  "Arroz Caldo": {
+    "cookTimeMinutes": 25,
+    "steps": [
+      "Prepare the ingredients: wash/cut rice, chicken, ginger, and set aside the rest.",
+      "Boil water or broth, add rice, and simmer until soft and flavorful.",
+      "Taste, adjust seasoning if needed, and serve hot."
+    ]
+  },
+  "Tapsilog Tipid": {
+    "cookTimeMinutes": 15,
+    "steps": [
+      "Prepare the ingredients: wash/cut beef tapa, egg, rice, and set aside the rest.",
+      "Saute garlic/onion if used, add beef tapa, and cook until done.",
+      "Taste, adjust seasoning if needed, and serve hot."
+    ]
+  },
+  "Corned Beef Rice": {
+    "cookTimeMinutes": 15,
+    "steps": [
+      "Prepare the ingredients: wash/cut corned beef, egg, rice, and set aside the rest.",
+      "Saute garlic/onion if used, add corned beef, and cook until done.",
+      "Taste, adjust seasoning if needed, and serve hot with rice."
+    ]
+  },
+  "Pinakbet": {
+    "cookTimeMinutes": 15,
+    "steps": [
+      "Prepare the ingredients: wash/cut squash, okra, eggplant, and set aside the rest.",
+      "Saute garlic/onion if used, add squash, and cook until done.",
+      "Taste, adjust seasoning if needed, and serve hot."
+    ]
+  },
+  "Laing Simple": {
+    "cookTimeMinutes": 15,
+    "steps": [
+      "Prepare the ingredients: wash/cut dried gabi leaves, coconut milk, chili, and set aside the rest.",
+      "Saute garlic/onion if used, add dried gabi leaves, and cook until done.",
+      "Taste, adjust seasoning if needed, and serve hot."
+    ]
+  },
+  "Fish Tinapa Rice": {
+    "cookTimeMinutes": 30,
+    "steps": [
+      "Prepare the ingredients: wash/cut tinapa, tomato, rice, and set aside the rest.",
+      "Saute garlic/onion if used, add tinapa, and cook until done.",
+      "Taste, adjust seasoning if needed, and serve hot with rice."
+    ]
+  },
+  "Lumpiang Gulay": {
+    "cookTimeMinutes": 15,
+    "steps": [
+      "Prepare the ingredients: wash/cut lumpia wrapper, cabbage, carrot, and set aside the rest.",
+      "Saute garlic/onion if used, add lumpia wrapper, and cook until done.",
+      "Taste, adjust seasoning if needed, and serve hot."
+    ]
+  },
+  "Munggo Guisado": {
+    "cookTimeMinutes": 15,
+    "steps": [
+      "Prepare the ingredients: wash/cut monggo, ampalaya leaves, garlic, and set aside the rest.",
+      "Saute garlic/onion if used, add monggo, and cook until done.",
+      "Taste, adjust seasoning if needed, and serve hot."
+    ]
+  },
+  "Tokwa Sisig Style": {
+    "cookTimeMinutes": 15,
+    "steps": [
+      "Prepare the ingredients: wash/cut tokwa, onion, calamansi, and set aside the rest.",
+      "Saute garlic/onion if used, add tokwa, and cook until done.",
+      "Taste, adjust seasoning if needed, and serve hot."
+    ]
+  }
+}

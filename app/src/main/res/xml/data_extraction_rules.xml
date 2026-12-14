@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+   PlateWise stores small local records (plans, favourites, recipe cache and
+   preferences). The Android default backup rules are enough; no extra filters
+   are needed for this school build.
+-->
+<data-extraction-rules>
+    <cloud-backup />
+</data-extraction-rules>

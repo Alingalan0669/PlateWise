@@ -1,0 +1,41 @@
+# Android Studio / IntelliJ
+*.iml
+.idea/
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+
+# Gradle
+.gradle/
+**/build/
+/captures
+.kotlin/
+.externalNativeBuild/
+.cxx/
+
+# Local machine configuration and secrets
+local.properties
+secrets.properties
+.env
+.env.*
+!.env.example
+
+# Firebase config is not used by PlateWise (no Firebase).
+google-services.json
+
+# Signing and key material
+debug.keystore
+*.jks
+*.keystore
+*.p12
+*.pem
+
+# Misc
+.DS_Store
+.android-preview/
+*-debug.log
+
+.vscode/

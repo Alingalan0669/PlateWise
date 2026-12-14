@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+   PlateWise keeps its data in Room and DataStore, both covered by the Android
+   default backup rules. No extra include/exclude filters are needed here.
+-->
+<full-backup-content />
